@@ -1,0 +1,14 @@
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+include = ["*.py", "tests/**/*.py"]
+exclude = [
+  "logs",
+  "sessions",
+  "session_backup",
+  "pids",
+]
+
+[tool.ruff.lint]
+# Keep the initial ruleset small to reduce migration risk.
+select = ["E9", "F63", "F7", "F82"]

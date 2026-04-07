@@ -1,0 +1,52 @@
+{
+  "invite_campaigns": [
+    {
+      "name": "示例群组邀请",
+      "target_group": "https://t.me/JJJJJTRX8",
+      "total_invite_count": 25,
+      "invite_per_session": 3,
+      "batch_size": 1,
+      "min_delay": 100,
+      "max_delay": 300,
+      "enabled": true,
+      "description": "Ff"
+    }
+  ],
+  "invite_settings": {
+    "retry_attempts": 3,
+    "flood_wait_multiplier": 1.2,
+    "auto_join_target_group": true,
+    "skip_bots": true,
+    "skip_premium_users": false,
+    "max_errors_per_session": 10,
+    "auto_promote_inviter_session": true,
+    "admin_session_name": "admin_session_name",
+    "admin_rank": "管理员",
+    "inter_session_delay_min": 3,
+    "inter_session_delay_max": 7,
+    "rate_limit": {
+      "enabled": true,
+      "window_seconds": 3600,
+      "max_per_session": 20,
+      "max_per_ip": 50,
+      "max_global": 300
+    }
+  },
+  "user_filters": {
+    "min_user_id": 1000,
+    "max_user_id": 999999999999,
+    "exclude_patterns": [
+      "bot",
+      "spam",
+      "fake"
+    ],
+    "include_verified_only": false,
+    "exclude_deleted_accounts": true
+  },
+  "safety_limits": {
+    "max_invites_per_hour": 200,
+    "max_invites_per_day": 1000,
+    "cooldown_after_flood": 3600,
+    "stop_on_peer_flood": true
+  }
+}

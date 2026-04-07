@@ -1,0 +1,24 @@
+# Local env and secrets
+.env
+.env.*
+
+# Runtime/session artifacts
+*.session
+*.session-journal
+sessions/
+session_backup/
+logs/
+*.log
+__pycache__/
+PROXY_USAGE_GUIDE.md
+# Local data files
+proxies.txt
+**/proxies*.txt
+**/export/
+**/exports/
+**/tmp/
+**/temp/
+**/cache/
+
+# Do not track docs/tests in this repo
+tests/

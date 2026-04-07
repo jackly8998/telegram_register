@@ -1,0 +1,51 @@
+{
+  "telegram": {
+    "api_id": 0,
+    "api_hash": "",
+    "sessions_dir": "sessions"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "message_listener.log",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "max_file_size": 10485760,
+    "backup_count": 5
+  },
+  "connection": {
+    "retries": 3,
+    "timeout": 30,
+    "reconnect_delay": 5,
+    "max_reconnect_attempts": 5,
+    "connection_check_interval": 30
+  },
+  "message": {
+    "format": "[{session}] [{time}] [{sender}]: {message}",
+    "time_format": "%Y-%m-%d %H:%M:%S",
+    "max_message_length": 1000,
+    "enable_message_logging": true
+  },
+  "filter": {
+    "keywords": [
+      "重要",
+      "urgent"
+    ],
+    "exclude_keywords": [
+      "广告",
+      "spam"
+    ],
+    "enable_private_messages": true,
+    "enable_group_messages": true,
+    "enable_channel_messages": true
+  },
+  "keyword": {
+    "enabled": false,
+    "keywords": [
+      "能量",
+      "能量闪兑",
+      "小时闪租"
+    ],
+    "output_file": "keyword.txt",
+    "only_groups": true,
+    "avoid_duplicates": true
+  }
+}
